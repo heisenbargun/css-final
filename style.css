@@ -1,0 +1,59 @@
+/* Skip link */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 10px;
+  background: black;
+  color: white;
+  padding: 8px;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+/* Navigation */
+.nav-list {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 20px;
+  padding: 10px;
+}
+
+.nav-list a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-list a:hover {
+  color: red;
+}
+
+/* Images */
+img {
+  border: 2px solid black;
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 100%;
+}
+
+/* Gallery grid */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* nth-child */
+.gallery img:nth-child(even) {
+  border-radius: 50%;
+}
+img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+  border: 3px solid #333;
+  padding: 5px;
+  border-radius: 12px;
+}
